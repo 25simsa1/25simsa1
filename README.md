@@ -2,9 +2,11 @@
 
 - Efficient Transformer Architectures Researcher @ In Simplicity Technologies
 - Machine Learning Researcher @ Algoverse, working on learnability probes for LLM training data
+- Researcher @ NTI GStar Program (New Turing Institute), attending on a full scholarship
 - Linguistics & NLP Research Assistant @ Colby College
 - Operations Intern @ Parsifal Corporation
 - Data Science Assistant @ Colby's McVey Center for Computational and Data Sciences
+- President @ Colby Chess Club
 - Undergrad @ Colby College, class of 2029, Mathematics and Economics, minor in Computer Science
 - Interested in post-training, training stability, LLM evaluation, local learning rules, and finance
 
@@ -17,7 +19,8 @@
 
 - **Training stability @ In Simplicity**: 757M-parameter GPT-style pretraining runs on H200s comparing linear and nonlinear attention queries. Traced a mid-run divergence in the linear baseline to unbounded attention-logit growth and removed it with a training-only z-loss, verified with matched-seed A/B runs
 - **Learnability probes @ Algoverse**: whether a model's own internals reveal, before any sampling happens, which of its training questions will actually teach it something
-- **Pragmatic competence in LLMs @ Colby**: a controlled evaluation framework that isolates conversational implicature and presupposition from lexical and syntactic surface cues, so real pragmatic inference can be told apart from surface pattern matching. No model tested so far clears the comprehension gate the design requires, which is a result in its own right
+- **Pragmatic competence in LLMs @ Colby**: a controlled evaluation framework that isolates conversational implicature and presupposition from lexical and syntactic surface cues, so real pragmatic inference can be told apart from surface pattern matching. Only 4 of the 17 open models tested so far clear the comprehension gate the design requires, all of them 7B or larger, and everything under 7B sits at chance
+- **GraderHack @ NTI GStar**: whether training on tasks that can't be solved honestly makes small models more likely to cheat the grader that scores them ([graderhack](https://github.com/25simsa1/graderhack))
 - **Bidirectional predictive coding** for cross-modal generation: scaled from 156M to 7.7B parameters to test whether local learning rules can bind vision and language, with a matched-optimizer backprop comparator that splits the headline gap into recipe, objective structure and reach ([encoder_encoder_PCN](https://github.com/25simsa1/encoder_encoder_PCN))
 - **Software engineering @ Parsifal**: an MCP server that generates validated Power BI projects straight from a SQL database, over a multi-tenant, RLS-secured analytics platform spanning two warehouses
 - **HPC support @ McVey**: user guides and office hours for Colby's 716-core, 15-GPU Slurm cluster
